@@ -1,0 +1,311 @@
+{
+  "volume": 25,
+  "number": 2,
+  "year": 2026,
+  "published_at": "2026-12-31 00:00:00",
+  "source": "https://koreascience.or.kr/journal/OSTRBU/v25n2.page",
+  "articles": [
+    {
+      "doi": "10.17477/jcea.2026.25.2.001",
+      "title": "Effects of U.S. Export Controls on the Integrated Circuits Industry in China, 2014 to 2026",
+      "authors": [
+        {
+          "name": "Dayana Sorokina",
+          "affiliation": "Faculty of World Economy and International Affairs, HSE University"
+        },
+        {
+          "name": "Ivan Deseatnicov",
+          "affiliation": "Faculty of World Economy and International Affairs, HSE University"
+        }
+      ],
+      "abstract": "This study examines the effects of U.S. export controls on publicly listed integrated circuit (IC) companies in the People's Republic of China (PRC). It uses quarterly financial data for 33 firms from 2014 to 2026, ten of which were added to the Entity List between 2019 and 2025, and estimates staggered difference-in-differences and event study models with placebo tests. The estimated effect of Entity List inclusion differs by segment. The revenue of IC producers and designers was nearly a quarter lower after inclusion on the Entity List, with the decline concentrated in the second and third years. Indirect evidence suggests that semiconductor equipment makers gained revenue after the December 2024 controls, consistent with import substitution toward domestic suppliers. Reported R&D expenditure fell less than revenue, so R&D intensity rose by 10 to 18 percentage points. The findings suggest that Entity List restrictions reduced the revenue of firms that depend on restricted inputs, while their reported R&D fell less than revenue.",
+      "pages": "1-25",
+      "keywords": [
+        "China",
+        "Integrated Circuits (IC)",
+        "U.S. Export Controls",
+        "Entity List",
+        "Difference-in-Differences (DiD)",
+        "Event Study",
+        "Semiconductor Industry"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635154056808.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.026",
+      "title": "Algorithmic Colonialism and Digital Resistance: A Cultural-Political Study of TikTok Refugees' Transnational Migration",
+      "authors": [
+        {
+          "name": "Fenglin Sun",
+          "affiliation": "Faculty of Humanities and Social Sciences, Macao Polytechnic University, School of Design, Guangxi Normal University"
+        },
+        {
+          "name": "Geng Li",
+          "affiliation": "Faculty of Humanities and Social Sciences at Macao Polytechnic University"
+        }
+      ],
+      "abstract": "This study investigates the reverse migration of U.S. TikTok users (self-identified as \"TikTok Refugees,\" N=34) to the Chinese platform Xiaohongshu in 2025. Through in-depth interviews and three-level coding, we examine how geopolitical platform bans and heterogeneous algorithmic logics jointly shape migrants' experiences. The findings reveal three interconnected mechanisms: (1) political exit as digital sovereignty practice (migration as resistance against U.S. tech oligopoly). (2) algorithmic performativity as affective labour (migrants strategically perform politeness and self-Orientalization to gain visibility in a foreign algorithmic regime). (3) content transcoding as everyday resistance (shifting from political critique to lifestyle narratives to navigate platform governance). By bridging macro-level algorithmic colonialism with micro-level user tactics through a meso-level analytical framework, this study constructs a negotiated identity reconstruction model. It contributes to platform labour debates by revealing how transnational digital migrants engage in unpaid cultural translation and emotional regulation, offering new insights into technological democratization beyond the traditional cultural adaptation paradigm.",
+      "pages": "26-44",
+      "keywords": [
+        "Algorithmic colonialism",
+        "Digital resistance",
+        "Platform labor",
+        "Intercultural Digital Subjectivity",
+        "TikTok refugees"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635157623302.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.045",
+      "title": "Living and Creating with ChatGPT: Authorship, authenticity, and fragmented generative AI norms in China, Japan, and South Korea, 2022-2025",
+      "authors": [
+        {
+          "name": "Yang Li",
+          "affiliation": "Department of Languages and Cultures (Oriental Languages and Cultures), Ghent University"
+        }
+      ],
+      "abstract": "This article examines how China, Japan, and South Korea have constructed different norms of authorship and cultural authenticity in AI-assisted textual creativity since the public release of ChatGPT. Rather than treating generative AI as a purely technical tool or regulatory object, it conceptualises AI-assisted writing, translation, copywriting, platform content, and text-based creative production as a process of sociotechnical norm-making. Based on a qualitative comparison of policy documents, copyright and industry guidelines, platform-related materials, and public controversies from 2022 to 2025, the materials examined indicate no shared regional norm across the three cases. Instead, they point to three localised thin normative orders. China has developed a security-oriented thin order, organised through a state-centred framework of content security, platform responsibility, service filing, and labelling. Japan has formed a harmonisation-oriented thin order, centred on copyright interpretation, human creative contribution, voluntary coordination, and cultural continuity. South Korea has moved towards a commercial-efficiency-oriented thin order, shaped by copyright registration, consumer recognition, platform trust, and post-commercial institutionalisation. The article argues that, across the three cases examined, \"living with ChatGPT\" is a fragmented process through which authorship, originality, cultural authenticity, and content responsibility are being renegotiated in everyday creative practice.",
+      "pages": "45-63",
+      "keywords": [
+        "AI-assisted creativity",
+        "sociotechnical norm-making",
+        "platform responsibility",
+        "copyright governance",
+        "cultural industries"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635143222991.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.064",
+      "title": "Communicative Functions and the Ongoing Enregisterment of Southwestern Guanhua in Digital Communication",
+      "authors": [
+        {
+          "name": "Xiaoyue Yu",
+          "affiliation": "Faculty of Arts and Social Sciences at the University of Technology Sydney"
+        }
+      ],
+      "abstract": "This study examines how Southwestern Guanhua is deployed in digital communication and what its communicative functions reveal about ongoing processes of dialect en registerment. While previous studies have documented the stylized use of Chinese dialects online, less attention has been paid to how digital communication contributes to the emergence of dialects as socially recognizable resources. Drawing on Agha's (2007) concept of enregisterment, this study approaches enregisterment not as a binary outcome but as an ongoing social process through which dialectal forms acquire performable values. Using a qualitative analysis of 73 posts containing Southwestern Guanhua features collected from the Honor of Kings Chaohua on Weibo, the study identifies four recurrent communicative functions: creating humor, enriching emotional expression, reconfiguring offensive expressions, and mobilizing regional affiliation. Rather than treating these functions as discrete categories, the analysis demonstrates that they reveal different semiotic mechanisms through which dialect expressions become socially recognizable in digital interaction. Some expressions remain interpretable through phonological resemblance to Putonghua, whereas others derive their communicative value from contextual coordination, established pragmatic constructions, orthographic abstraction, or broader histories of cultural circulation. These mechanisms should not be understood as successive stages of a single enregisterment trajectory; instead, they illustrate multiple pathways through which dialectal forms acquire social meaning. The study therefore argues that digital communication does not simply disseminate regional dialects but provides conditions under which different kinds of recognizability and performable values can emerge. By linking communicative function to enregisterment, the study contributes to research on Chinese digital communication by showing how dialect resources become available for interactional work beyond their original speech communities.",
+      "pages": "64-85",
+      "keywords": [
+        "Southwestern Guanhua",
+        "Digital communication",
+        "Internet Culture",
+        "Weibo"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635143223076.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.086",
+      "title": "National Roles and ASEAN Diplomacy of the Philippines: The Logic of Participation in ASEAN Political Security Cooperation",
+      "authors": [
+        {
+          "name": "Xiaojuan Qiu",
+          "affiliation": "School of Marxism at Jiangxi University of Finance and Economics"
+        },
+        {
+          "name": "Yuxi Huang",
+          "affiliation": "Information and Communication Sciences at Gresec (Groupe de Recherche sur les Enjeux de la Communication) at Universite Grenoble Alpes in Grenoble"
+        }
+      ],
+      "abstract": "Studies of small state diplomacy have largely focused on relations with major powers, while the role of materially constrained states within regional institutions has received comparatively less attention. Drawing on role theory, this article examines the Philippines' participation in ASEAN political-security cooperation from 2010 to 2025, spanning the Aquino III, Duterte, and Marcos Jr. administrations. It argues that the interaction between national role conceptions and external role expectations has generated four recurrent patterns of role performance: supporter, pioneer, advocate, and bridge builder. Despite shifts in policy instruments, strategic priorities, and great-power alignments across administrations, these role performances have persisted through processes of role learning, adaptation, and normalization. The article contributes to the literature on small state diplomacy by demonstrating how relatively less powerful states maintain diplomatic agency and sustain policy continuity within regional institutions amid changing domestic and international environments.",
+      "pages": "86-106",
+      "keywords": [
+        "Philippines",
+        "ASEAN",
+        "national role conceptions",
+        "foreign policy",
+        "ASEAN PoliticalSecurity Community"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635154055719.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.107",
+      "title": "From NFO (Need for Orientation) to NFC (Need for Consideration): The Revised Concept of Uncertainty Predicting Agenda-Setting Effects",
+      "authors": [
+        {
+          "name": "Seohyun An",
+          "affiliation": "Communication and Media Research Center, Ewha Womans University"
+        },
+        {
+          "name": "Kayoung Jeon",
+          "affiliation": "Communication and Media Research Center, Ewha Womans University"
+        },
+        {
+          "name": "Gunho Lee",
+          "affiliation": "Division of Communication and Media, Ewha Womans University"
+        }
+      ],
+      "abstract": "In order to elaborate the concept of uncertainty within agenda-setting theory, this study redefines uncertainty as the Need for Consideration (NFC), encompassing both optimistic and pessimistic reasons for information consumption. We propose four categories of uncertainty: 'ambivalent,' 'univalent-pessimistic,' 'univalent-optimistic,' and 'indifferent.' To validate this new classification, we analyzed South Koreans' characteristics of political information acquisition regarding the Hong Kong Protests. Individuals with the 'ambivalent' type were seen to actively utilize information to maximize benefits and minimize losses, contrasting with those of the 'indifferent' type, characterized by the lowest NFC, who did not display such inclinations. Furthermore, those with the 'indifferent' type demonstrated significant changes in agenda-setting effects both in the first level and in the cognitive attributes of the second level. The results of this study support that this re-conceptualized uncertainty is effective when understanding people's needs for considering information on the Hong Kong Protests. These results are expected to be applicable when interpreting the public's attitudes towards complicated political situations in Eastern Asian countries.",
+      "pages": "107-132",
+      "keywords": [
+        "Uncertainty",
+        "Agenda-Setting Theory",
+        "Need for Orientation (NFO)",
+        "Political Consideration",
+        "The Hong Kong Protest"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635154056678.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.133",
+      "title": "The Impact of Foreign Direct Investment on Income Convergence in Vietnam: The Moderating Role of Spatial Spillover Effects",
+      "authors": [
+        {
+          "name": "Hoang Manh Hung",
+          "affiliation": "Department of Economics and Accounting at Quy Nhon University"
+        },
+        {
+          "name": "Tran Thi Tung Quyen",
+          "affiliation": "Quang Trung University"
+        },
+        {
+          "name": "Dao Nhat Minh",
+          "affiliation": "Department of Economics and Accounting at Quy Nhon University"
+        }
+      ],
+      "abstract": "This study employed a spatial dynamic panel data model to examine the moderating role of spatial spillover effects in the relationship between Foreign Direct Investment (FDI) and income convergence across provinces in Vietnam. The dataset covered 63 provinces and cities over the period 2007-2024. The empirical results revealed that FDI not only exerted a direct positive effect on the host province but also generated significant indirect spillover effects on neighboring provinces. Both effects were positive and observable in the short run as well as the long run. Moreover, the economic development of one locality tended to stimulate growth in adjacent areas, thereby contributing to a reduction in income disparities across regions. These findings suggest that incorporating spatial spillover effects into the income convergence model enhances the convergence rate and leads to a substantial mitigation of regional income inequality in Vietnam.",
+      "pages": "133-153",
+      "keywords": [
+        "FDI",
+        "Income Convergence",
+        "Spatial Spillover Effects"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635157623990.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.154",
+      "title": "Parental Migration and Childhood Illness: Evidence from Left-Behind Children in Vietnam",
+      "authors": [
+        {
+          "name": "Kim M. Le",
+          "affiliation": "Department of Economics and Accounting at Quy Nhon University"
+        }
+      ],
+      "abstract": "This paper investigates the impact of parental migration on the frequency of illnesses among left-behind children in Vietnam. Using repeated cross-sectional data from the Vietnam Household Living Standards Surveys for the period 2016-2020, I employ an endogenous treatment Poisson regression model, with the historical average migration rate at the provincial level serving as an instrumental variable. This approach addresses potential endogeneity arising from the two-way causal relationship between parental migration decisions and child health, as well as from unobserved factors affecting these outcomes. The findings show that parental migration significantly reduces the frequency of illnesses among left-behind children. This positive effect is consistent across genders and age groups, although boys and older children experience greater reductions in illness episodes compared to girls and younger children. Furthermore, my analysis highlights that childhood illness is influenced by various socioeconomic and demographic factors, including age, gender, parental education, household size, ethnicity, and area of residence. This study makes an important contribution to the growing literature on migration and child welfare in developing countries by providing rare empirical evidence from Vietnam, where parental migration is widespread and central to rural livelihoods. My findings offer useful insights for policymakers in designing interventions that both maximize the benefits of parental migration and minimize its potential drawbacks. Ultimately, this contributes to improving the welfare of left-behind children in Vietnam, particularly regarding their health.",
+      "pages": "154-175",
+      "keywords": [
+        "Parental migration",
+        "childhood illness",
+        "left-behind children",
+        "Vietnam"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635154056068.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.176",
+      "title": "Exploring the Influences on Corporate Bond Market Development in Bangladesh: Moderating Effects of Investors' Financial Literacy",
+      "authors": [
+        {
+          "name": "Md Yousuf Harun",
+          "affiliation": "Department of Finance and Banking at Jahangirnagar University"
+        },
+        {
+          "name": "Md Rizvy Ahmed",
+          "affiliation": "Academy for Securities Markets (BASM)"
+        },
+        {
+          "name": "Md Gulam Sharoar Hossain Khan",
+          "affiliation": "Daffodil International University"
+        }
+      ],
+      "abstract": "This study examines the influences on corporate bond market development (CBMD) in Bangladesh, emphasising the moderating effect of investors' financial literacy (FL). This study used a survey questionnaire to collect quantitative data from 300 individual corporate bond investors in Bangladesh. Smart-PLS 4 is used to explore the relationships among variables and the moderating effect of investors' FL. Results show that macroeconomic factors and corporate performance significantly promote CBMD. However, government policies and regulations have no direct impact. FL positively moderates the relationship between corporate performance and CBMD but does not influence macroeconomic factors. Interestingly, it negatively moderates the effect of government policy, suggesting that financially literate investors may be more critical of ineffective or inadequate policy measures. This study suggests enhancing investor FL and strengthening corporate performance can boost CBMD, while policy reforms must address investor concerns to gain their confidence and effectiveness. This study is limited to individual investors in Bangladesh, which may affect generalizability. Future research should include institutional participants, explore additional moderating variables like trust or digital literacy, and conduct cross-country comparisons to offer a more comprehensive understanding of investor behaviour and enhance the study's external validity.",
+      "pages": "175-195",
+      "keywords": [
+        "Corporate bond market development",
+        "corporate bond market",
+        "financial literacy",
+        "corporate performance",
+        "Bangladesh"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635154056109.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.196",
+      "title": "Preventing Child-to-Parent Verbal Violence: Exploring the Role of Family Communication in the Digital Era",
+      "authors": [
+        {
+          "name": "Fitria Ayuningtyas",
+          "affiliation": "Research Center for Society and Culture, National Research and Innovation Agency (BRIN)"
+        },
+        {
+          "name": "Anter Venus",
+          "affiliation": "Department of Communication, Faculty of Social and Political Sciences, Universitas Pembangunan Nasional Veteran Jakarta"
+        },
+        {
+          "name": "Kumala Hayati",
+          "affiliation": "Department of Communication, Faculty of Social and Political Sciences, Universitas Pembangunan Nasional Veteran Jakarta"
+        },
+        {
+          "name": "Anuar Ali",
+          "affiliation": "Faculty of Mass Communication and Media Studies, Universiti Teknologi MARA (UiTM)"
+        }
+      ],
+      "abstract": "Parenting practices, emotional intelligence, and the home environment play vital roles in addressing child-to-parent violence. In today's digital era, children's lives are shaped not only by real-world experiences but also by virtual interactions through smartphones, which can strengthen or strain family connections. Research indicates that children raised in authoritative households, where warmth is balanced with clear rules, are less likely to engage in violence. Such environments provide safety, discipline, and emotional outlets that do not involve abuse or exploitation. This study employs a qualitative, phenomenological approach to explore how family communication reduces violence and abuse. Data were gathered through in-depth interviews with ten informants from Indonesia and Malaysia and analyzed using NVivo 12, complemented by a literature review. Findings highlight that authoritative parenting, characterized by love, support, and consistent boundaries, is effective in preventing the escalation of violence. Consistent discipline helps children understand consequences, fostering accountability and strengthening parent-child relationships. These findings contribute to achieving Sustainable Development Goal (SDG) 16 by promoting peaceful, non-violent family environments, and SDG 3 by supporting mental health and well-being through positive family communication and parenting practices.",
+      "pages": "196-228",
+      "keywords": [
+        "Child-to-Parent Violence",
+        "Digital Era and Family Relationships",
+        "Family Communication",
+        "Health Communication",
+        "Violence Prevention",
+        "Emotional Intelligence"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635154056387.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.229",
+      "title": "A Korean Drama Series (Film Series) Approach in Bank Central Asia's Financial Literacy Campaign in Indonesia",
+      "authors": [
+        {
+          "name": "Ahmad Toni",
+          "affiliation": "Department of Communications Science, Faculty of Communications and Creative Design, Universitas Budi Luhur"
+        },
+        {
+          "name": "Jauharotul Maknunah",
+          "affiliation": "Department of Instrumentation and Control, Faculty of Technique, Politeknik Negeri Indramayu"
+        },
+        {
+          "name": "Ni Gusti Ayu Ketut Kurniasar",
+          "affiliation": "Department of Communications Science, Faculty of Communications and Creative Design, Universitas Budi Luhur"
+        }
+      ],
+      "abstract": "This study analyzes a financial literacy campaign using a Barthesian semiotic framework, focusing on the construction and communication of meaning to Indonesian youths through a Korean drama-inspired narrative. The campaign functions as a system of signs where everyday interactions, such as dialogue, humor, and family dynamics, act as signifiers for transmitting financial awareness, digital adaptation, and entrepreneurial behavior. At the denotative level, the campaign presents familiar situations such as opening bank accounts, managing digital orders, and identifying scams, reflecting the everyday realities of MSMEs actors. At the connotative level, these representations embed adaptability, trust, and relational decision-making, in line with the cultural preferences of Indonesian youth influenced by Korean dramas. The narrative style enhances engagement by framing financial practices as emotionally resonant and socially embedded experiences rather than abstract knowledge. At the level of myth, the campaign promotes the idea that financial success is achievable through individual effort, digital literacy, and entrepreneurial resilience, presenting the values as natural and universal. The results show that the method is effective in increasing engagement, comprehension, and retention through narrative immersion and behavioral modeling. This study also simplifies structural economic challenges and reinforces individualistic notions of success. The campaign reports the potential of culturally relevant storytelling in financial education while emphasizing the need for more critical andcontextual perspectives.",
+      "pages": "229-256",
+      "keywords": [
+        "K-drama series",
+        "narrative style",
+        "financial campaign",
+        "Indonesian youth",
+        "digital literacy",
+        "semiotic framework"
+      ],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635143223032.page",
+      "article_type": "Research Article"
+    },
+    {
+      "doi": "10.17477/jcea.2026.25.2.257",
+      "title": "Book Review: Dechun Zhang (2026) Digital Nationalism and Affective Governance: Propaganda, Public Sentiment, and Soft Authoritarianism in China. Routledge.",
+      "authors": [
+        {
+          "name": "Yanlin Yu",
+          "affiliation": "University of Tsukuba"
+        }
+      ],
+      "abstract": null,
+      "pages": "257-261",
+      "keywords": [],
+      "koreascience_url": "https://koreascience.or.kr/article/JAKO202635154055902.page",
+      "article_type": "Book Review"
+    }
+  ]
+}

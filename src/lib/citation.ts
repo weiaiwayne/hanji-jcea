@@ -49,17 +49,21 @@ function endPunct(title: string): string {
 }
 
 export function toAPA(a: ArticleFull): string {
-  const authors = authorsOf(a)
-    .map((au) => {
-      const { family, given } = splitName(au.name);
-      const initials = given
-        .split(/\s+/)
-        .filter(Boolean)
-        .map((g) => g[0].toUpperCase() + ".")
-        .join(" ");
-      return initials ? `${family}, ${initials}` : family;
-    })
-    .join(", ");
+  const names = authorsOf(a).map((au) => {
+    const { family, given } = splitName(au.name);
+    const initials = given
+      .split(/\s+/)
+      .filter(Boolean)
+      .map((g) => g[0].toUpperCase() + ".")
+      .join(" ");
+    return initials ? `${family}, ${initials}` : family;
+  });
+  // APA 7 reference list: "A, B, & C"; with inverted names the comma before
+  // "&" is kept for two authors too ("Harun, M. Y., & Ahmed, M. R.")
+  const authors =
+    names.length > 1
+      ? `${names.slice(0, -1).join(", ")}, & ${names[names.length - 1]}`
+      : names[0] ?? "";
   const vol = a.volume ? `${a.volume}(${a.number})` : "";
   const pages = a.pages ? `, ${a.pages}` : "";
   const doi = a.doi ? ` https://doi.org/${a.doi}` : "";
