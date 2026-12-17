@@ -3,9 +3,10 @@ import { fmtDate } from "@/lib/format";
 import ArticleListItem, { type ArticleListRow } from "@/components/ArticleListItem";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { canonical } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Current Issue" };
+export const metadata: Metadata = { title: "Current Issue", alternates: canonical("/current-issue") };
 
 export default function CurrentIssuePage() {
   const db = getDb();

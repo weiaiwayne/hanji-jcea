@@ -3,8 +3,26 @@ import { fmtDate } from "@/lib/format";
 import ArticleListItem, { type ArticleListRow } from "@/components/ArticleListItem";
 import { Breadcrumbs } from "@/components/ui";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { canonical } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const issue = getDb()
+    .prepare("SELECT id, volume, number, year FROM issues WHERE id = ? AND status = 'published'")
+    .get(Number(id)) as { id: number; volume: number; number: number; year: number } | undefined;
+  if (!issue) return { title: "Issue not found" };
+  return {
+    title: `Vol. ${issue.volume}, No. ${issue.number} (${issue.year})`,
+    alternates: canonical(`/issue/${issue.id}`),
+  };
+}
 
 export default async function IssuePage({
   params,

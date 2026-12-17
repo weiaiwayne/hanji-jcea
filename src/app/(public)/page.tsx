@@ -4,6 +4,10 @@ import { fmtDate } from "@/lib/format";
 import { EDITORIAL_SYSTEM_ENABLED } from "@/lib/flags";
 import { withBasePath } from "@/components/CmsContent";
 import { ArrowRight, BookOpen, FileText, Megaphone } from "lucide-react";
+import type { Metadata } from "next";
+import { canonical } from "@/lib/site";
+
+export const metadata: Metadata = { alternates: canonical("/") };
 
 export const dynamic = "force-dynamic";
 

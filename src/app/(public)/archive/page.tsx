@@ -1,9 +1,10 @@
 import { getDb } from "@/lib/db";
 import type { Metadata } from "next";
 import ArchiveBrowser from "./ArchiveBrowser";
+import { canonical } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Past Issues" };
+export const metadata: Metadata = { title: "Past Issues", alternates: canonical("/archive") };
 
 export default function ArchivePage() {
   const db = getDb();

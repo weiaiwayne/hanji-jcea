@@ -10,6 +10,7 @@ import Link from "next/link";
 import CitationBox from "./CitationBox";
 
 import { api } from "@/lib/basePath";
+import { canonical } from "@/lib/site";
 export const dynamic = "force-dynamic";
 
 interface AiAsset {
@@ -51,6 +52,7 @@ export async function generateMetadata({
   return {
     title: article.title,
     description: article.abstract.slice(0, 200),
+    alternates: canonical(`/article/${article.id}`),
     openGraph: {
       title: article.title,
       description: article.abstract.slice(0, 200),

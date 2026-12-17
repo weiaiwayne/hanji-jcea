@@ -2,9 +2,10 @@ import Link from "next/link";
 import { getDb, getSettings, parseJson } from "@/lib/db";
 import type { Metadata } from "next";
 import BoardList from "./BoardList";
+import { canonical } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Editorial Board" };
+export const metadata: Metadata = { title: "Editorial Board", alternates: canonical("/editorial-board") };
 
 export interface BoardMember {
   id: number;
