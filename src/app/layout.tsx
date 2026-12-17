@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
-import { SITE_URL } from "@/lib/site";
+import { IS_OFFICIAL_SITE, SITE_URL } from "@/lib/site";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -39,18 +39,21 @@ export default function RootLayout({
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
-        <div
-          role="note"
-          aria-label="Site announcement"
-          className="bg-accent-500 px-4 py-1.5 text-center text-xs font-medium text-primary-950 sm:py-2 sm:text-sm"
-        >
-          <strong>You are viewing a preview of JCEA&rsquo;s new website</strong> at a
-          temporary test address. The journal&rsquo;s official website is{" "}
-          <a href="https://jceasia.org/" className="underline hover:text-primary-800">
-            jceasia.org
-          </a>
-          , which still shows the current site; in 2027 jceasia.org will switch to this new design.
-        </div>
+        {/* Preview banner: test builds only. The official site (jceasia.org) shows none. */}
+        {!IS_OFFICIAL_SITE && (
+          <div
+            role="note"
+            aria-label="Site announcement"
+            className="bg-accent-500 px-4 py-1.5 text-center text-xs font-medium text-primary-950 sm:py-2 sm:text-sm"
+          >
+            <strong>You are viewing a preview of JCEA&rsquo;s new website</strong> at a
+            temporary test address. The journal&rsquo;s official website is{" "}
+            <a href="https://jceasia.org/" className="underline hover:text-primary-800">
+              jceasia.org
+            </a>
+            , which still shows the current site; in 2027 jceasia.org will switch to this new design.
+          </div>
+        )}
         {children}
       </body>
     </html>

@@ -19,3 +19,18 @@ export function absoluteUrl(path: string): string {
 export function canonical(path: string) {
   return { canonical: absoluteUrl(path) };
 }
+
+/** True only for a build whose public address is the official domain (the root build). */
+export const IS_OFFICIAL_SITE = new URL(SITE_URL).hostname === "jceasia.org";
+
+/**
+ * News ids this deployment hides without touching the shared database, e.g.
+ * JCEA_HIDDEN_NEWS_IDS=7 in jcea-claude-root.service hides the preview post on
+ * jceasia.org while the /jcea test site still shows it. Read at request time.
+ */
+export function hiddenNewsIds(): number[] {
+  return (process.env.JCEA_HIDDEN_NEWS_IDS || "")
+    .split(",")
+    .map((s) => Number(s.trim()))
+    .filter((n) => Number.isInteger(n) && n > 0);
+}

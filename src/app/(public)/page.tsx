@@ -5,7 +5,7 @@ import { EDITORIAL_SYSTEM_ENABLED } from "@/lib/flags";
 import { withBasePath } from "@/components/CmsContent";
 import { ArrowRight, BookOpen, FileText, Megaphone } from "lucide-react";
 import type { Metadata } from "next";
-import { canonical } from "@/lib/site";
+import { canonical, hiddenNewsIds } from "@/lib/site";
 
 export const metadata: Metadata = { alternates: canonical("/") };
 
@@ -47,9 +47,14 @@ export default function HomePage() {
     )
     .all() as ArticleRow[];
 
-  const news = db
-    .prepare("SELECT * FROM news WHERE published = 1 ORDER BY published_at DESC LIMIT 4")
-    .all() as { id: number; title: string; body: string; published_at: string }[];
+  const hiddenNews = hiddenNewsIds();
+  const news = (
+    db
+      .prepare("SELECT * FROM news WHERE published = 1 ORDER BY published_at DESC LIMIT ?")
+      .all(4 + hiddenNews.length) as { id: number; title: string; body: string; published_at: string }[]
+  )
+    .filter((n) => !hiddenNews.includes(n.id))
+    .slice(0, 4);
 
   return (
     <>
