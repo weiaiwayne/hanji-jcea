@@ -1,0 +1,51 @@
+old_path,new_path,note
+/,/,"same path on the new site, no redirect"
+/home,/,"existing Next.js redirect, folded in"
+/submission,/submission,"same path on the new site, no redirect"
+/about-journal,/about-journal,"same path on the new site, no redirect"
+/copyright,/copyright,"same path on the new site, no redirect"
+/editorial-board,/editorial-board,"same path on the new site, no redirect"
+/abstracting-indexing,/abstracting-indexing,"same path on the new site, no redirect"
+/contact,/contact,"same path on the new site, no redirect"
+/editorial-process,/editorial-process,"same path on the new site, no redirect"
+/best-paper,/best-paper,"same path on the new site, no redirect"
+/2026-jcea-summer-workshop,/2026-jcea-summer-workshop,"same path on the new site, no redirect"
+/cfp2025,/call-for-papers,"existing Next.js redirect, folded in"
+/conference-2025,/conference,"existing Next.js redirect, folded in"
+/cfp-special-issue-on-soft-power-and-public-diplomacy-in-east-asia,/issue/5,2018 CFP; the special issue it called for is Vol. 17 No. 1
+/new-page-1,/issue/8,"2019 CFP ""Media Manipulation, Fake News, and Misinformation""; published as Vol. 18 No. 2"
+/siguesteditor,/call-for-papers,"call for special-issue guest editors; no equivalent, closest parent"
+/watef-2019-spring,/conference,"WATEF 2019 conference page; no equivalent, closest parent"
+/new-page,/conference,"duplicate of the WATEF 2019 conference page; no equivalent, closest parent"
+/disc2021,/conference,"DISC2021 conference page; no equivalent, closest parent"
+/new-nodexl-network-insight-award-for-2019,/best-paper,"NodeXL award announcement; no equivalent, closest parent (awards)"
+/call-for,/editorial-board,"call for associate editor (closed); no equivalent, closest parent"
+/call-for-assistant-managing-editor,/editorial-board,"call for assistant managing editor (closed); no equivalent, closest parent"
+/professor-loet-leydesdorff,/about-journal,"NO GOOD TARGET: condolence note, not ported"
+/jung,/about-journal,"NO GOOD TARGET: Dr. Kyujin Jung memorial page, not ported"
+/english,/about-journal,"NO GOOD TARGET: Dr. Kyujin Jung memorial page, not ported"
+/park,/about-journal,"NO GOOD TARGET: Dr. Kyujin Jung memorial page, not ported"
+/pagexu,/about-journal,"NO GOOD TARGET: Dr. Kyujin Jung memorial page, not ported"
+/pagean,/about-journal,"NO GOOD TARGET: Dr. Kyujin Jung memorial page, not ported"
+/tkachkawasaki,/about-journal,"NO GOOD TARGET: Dr. Kyujin Jung memorial page, not ported"
+/s/2026-JCEA-Summer-Workshop.pdf,/files/2026-JCEA-Summer-Workshop-EN.pdf,same file (md5 match)
+/s/2026-WATEF-_.pdf,/files/2026-JCEA-Summer-Workshop-KO.pdf,"same file (md5 match), Korean brochure"
+/s/JCEA-Special-Isuue.pdf,/files/CFP-Digital-Transformations-in-Asian-Politics.pdf,same file (md5 match)
+/s/Special-issue_Living-with-ChatGPT-Social-Psychological-and-Economic-Impacts-of-Generative-AI-in-East.pdf,/files/CFP-Living-with-ChatGPT.pdf,same file (md5 match)
+/s/JCEA_Special-Issue-Guidelines.pdf,/files/JCEA-Special-Issue-Guidelines.pdf,same file (md5 match)
+/s/JCEA-Form_Request-for-authorship-change.docx,/files/JCEA-Request-for-Authorship-Change.docx,same file (md5 match)
+/s/17_1_Editorial-Final_Ayhan.pdf,/article/38,Vol. 17 No. 1 editorial (Ayhan); full text on KoreaScience
+/s/17_2_1_JCEA_Shapiro.pdf,/article/47,Vol. 17 No. 2 article (Shapiro et al.)
+/s/17_2_2_JCEA_Lee_03182019.pdf,/article/48,Vol. 17 No. 2 article (Lee & Tkach-Kawasaki)
+/s/17_2_3_JCEA_Sharif.pdf,/article/49,Vol. 17 No. 2 article (Sharif et al.)
+/s/17_2_4_JCEA_Haruki.pdf,/article/50,Vol. 17 No. 2 article (Wada Haruki)
+/s/17_2_5_JCEA_Novikova.pdf,/article/51,Vol. 17 No. 2 book review (Novikova)
+/s/17_2_6_JCEA_Valero.pdf,/article/52,Vol. 17 No. 2 editorial note (Valero)
+/s/17_2_7_JCEA_Li_03152019.docx,/article/53,"Vol. 17 No. 2 article (Li et al.), old .docx"
+/s/210329-NodeXL-Award-Info.pdf,/best-paper,"NodeXL award flyer; no equivalent, closest parent"
+/s/Copyright-Transfer_JCEA.doc,/copyright,copyright transfer form deliberately not ported (authors keep copyright)
+/s/Han-Woo-PARK_Vitaphoto-12_Long-1.pdf,/editorial-board,"Editor-in-Chief CV; not ported, closest parent"
+/sitemap.xml,/sitemap.xml,served by the new site (new sitemap)
+/robots.txt,/robots.txt,served by the new site
+/assets/ui-icons.svg,,"Squarespace system asset, not a public page; no redirect (404)"
+/universal/svg/social-accounts.svg,,"Squarespace system asset, not a public page; no redirect (404)"

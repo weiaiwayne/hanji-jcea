@@ -1,0 +1,50 @@
+# Public paths on https://jceasia.org (Squarespace), harvested 2026-12-17
+# status  type  path  [sitemap|crawl-only]  [Squarespace file-host target]
+200	text/html	/	crawl-only	
+200	text/html	/2026-jcea-summer-workshop	sitemap	
+200	text/html	/about-journal	sitemap	
+200	text/html	/abstracting-indexing	sitemap	
+200	image/svg+xml	/assets/ui-icons.svg	crawl-only	
+200	text/html	/best-paper	sitemap	
+200	text/html	/call-for	sitemap	
+200	text/html	/call-for-assistant-managing-editor	sitemap	
+200	text/html	/cfp-special-issue-on-soft-power-and-public-diplomacy-in-east-asia	sitemap	
+200	text/html	/cfp2025	sitemap	
+200	text/html	/conference-2025	sitemap	
+200	text/html	/contact	sitemap	
+200	text/html	/copyright	sitemap	
+200	text/html	/disc2021	sitemap	
+200	text/html	/editorial-board	sitemap	
+200	text/html	/editorial-process	sitemap	
+200	text/html	/english	sitemap	
+200	text/html	/home	sitemap	
+200	text/html	/jung	sitemap	
+200	text/html	/new-nodexl-network-insight-award-for-2019	sitemap	
+200	text/html	/new-page	sitemap	
+200	text/html	/new-page-1	sitemap	
+200	text/html	/pagean	sitemap	
+200	text/html	/pagexu	sitemap	
+200	text/html	/park	sitemap	
+200	text/html	/professor-loet-leydesdorff	sitemap	
+302	redirect	/s/17_1_Editorial-Final_Ayhan.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5b5e92886d2a73ec3d41d6c5/1532924566419/17_1_Editorial+Final_Ayhan.pdf
+302	redirect	/s/17_2_1_JCEA_Shapiro.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5c20e15d70a6ad50aaa70450/1545658728278/17_2_1_JCEA_Shapiro.pdf
+302	redirect	/s/17_2_2_JCEA_Lee_03182019.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5c8f27e341920294c2a1adce/1552885732533/17_2_2_JCEA_Lee_03182019+.pdf
+302	redirect	/s/17_2_3_JCEA_Sharif.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5c20e24e2b6a283c7297a3bc/1545658961477/17_2_3_JCEA_Sharif.pdf
+302	redirect	/s/17_2_4_JCEA_Haruki.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5c20e2a70e2e726d8bf976a0/1545659049877/17_2_4_JCEA_Haruki.pdf
+302	redirect	/s/17_2_5_JCEA_Novikova.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5c20e31e4d7a9c6cf879c6e2/1545659167345/17_2_5_JCEA_Novikova.pdf
+302	redirect	/s/17_2_6_JCEA_Valero.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5c20e38840ec9a0a40f27560/1545659273553/17_2_6_JCEA_Valero.pdf
+302	redirect	/s/17_2_7_JCEA_Li_03152019.docx	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5c8f28130d9297ab47186848/1552885780898/17_2_7_JCEA_Li_03152019.docx
+302	redirect	/s/2026-JCEA-Summer-Workshop.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/6a6a157a0df9e15aa82f0758/1785337210730/2026+JCEA+Summer+Workshop.pdf
+302	redirect	/s/2026-WATEF-_.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/6a6a158aebec024888f6433d/1785337226927/2026%E1%84%82%E1%85%A7%E1%86%AB+WATEF+%E1%84%92%E1%85%A1%E1%84%80%E1%85%A8+%E1%84%8B%E1%85%AF%E1%84%8F%E1%85%B3%E1%84%89%E1%85%A3%E1%86%B8+%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC%E1%86%A8%E1%84%8B%E1%85%A1%E1%86%AB+%E1%84%86%E1%85%B5%E1%86%BE+%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%80%E1%85%B5%E1%84%8E%E1%85%A9%E1%86%BC%E1%84%92%E1%85%AC_%E1%84%80%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AD%E1%86%BC.pdf
+302	redirect	/s/210329-NodeXL-Award-Info.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/6061f465bbd5805f4e1b798b/1617032293881/210329+NodeXL+Award+Info.pdf
+302	redirect	/s/Copyright-Transfer_JCEA.doc	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5db0628aef8fd04d6ae64e81/1571840650357/Copyright+Transfer_JCEA.doc
+302	redirect	/s/Han-Woo-PARK_Vitaphoto-12_Long-1.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/63b60e69f9c34a7124444f45/1672875626489/Han+Woo+PARK_Vita%28photo%29+12_Long+%281%29.pdf
+302	redirect	/s/JCEA-Form_Request-for-authorship-change.docx	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/6332118b29d88357a496eede/1664225675422/JCEA+Form_Request+for+authorship+change.docx
+302	redirect	/s/JCEA-Special-Isuue.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/6672ab27ad27ff0fbbe9f706/1718790952619/JCEA+Special+Isuue.pdf
+302	redirect	/s/JCEA_Special-Issue-Guidelines.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/5dbf24c790a19c6c658e6820/1572807879292/JCEA_Special+Issue+Guidelines.pdf
+302	redirect	/s/Special-issue_Living-with-ChatGPT-Social-Psychological-and-Economic-Impacts-of-Generative-AI-in-East.pdf	crawl-only	https://static1.squarespace.com/static/59823f57197aea3038e12bc7/t/68c066425a9c870b76ff8d57/1757439554967/Special+issue_Living+with+ChatGPT-+Social%2C+Psychological%2C+and+Economic+Impacts+of+Generative+AI+in+East+Asia.pdf
+200	text/html	/siguesteditor	sitemap	
+200	text/html	/submission	sitemap	
+200	text/html	/tkachkawasaki	sitemap	
+200	image/svg+xml	/universal/svg/social-accounts.svg	crawl-only	
+200	text/html	/watef-2019-spring	sitemap	
