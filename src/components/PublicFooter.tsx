@@ -71,6 +71,7 @@ export default function PublicFooter({
           <ul className="space-y-2 text-sm">
             <li><Link className="hover:text-white hover:underline" href="/editorial-process">Editorial Process &amp; Peer Review</Link></li>
             <li><Link className="hover:text-white hover:underline" href="/publication-ethics">Publication Ethics</Link></li>
+            <li><Link className="hover:text-white hover:underline" href="/ai-policy">Use of AI Tools</Link></li>
             <li><Link className="hover:text-white hover:underline" href="/copyright">Copyright &amp; Licence</Link></li>
             <li><Link className="hover:text-white hover:underline" href="/author-fees">Author Fees &amp; Business Model</Link></li>
             <li><Link className="hover:text-white hover:underline" href="/archiving-and-preservation">Archiving &amp; Preservation</Link></li>

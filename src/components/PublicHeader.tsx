@@ -28,6 +28,7 @@ const NAV: NavItem[] = [
     children: [
       { label: "Editorial Process & Peer Review", href: "/editorial-process" },
       { label: "Publication Ethics", href: "/publication-ethics" },
+      { label: "Use of AI Tools", href: "/ai-policy" },
       { label: "Copyright & Licence", href: "/copyright" },
       { label: "Author Fees & Business Model", href: "/author-fees" },
       { label: "Archiving & Preservation", href: "/archiving-and-preservation" },
