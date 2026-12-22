@@ -14,6 +14,7 @@ const STATIC_PAGES = [
   "/submission",
   "/author-fees",
   "/publication-ethics",
+  "/ai-policy",
   "/copyright",
   "/archiving-and-preservation",
   "/abstracting-indexing",
